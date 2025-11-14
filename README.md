@@ -48,7 +48,7 @@ It can:
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/Shivan5h/Voice-2-Voice.git
+git clone https://github.com/dhruvjain-github/voice-to-voice
 cd voice-2-voice-agent
 ```
 
